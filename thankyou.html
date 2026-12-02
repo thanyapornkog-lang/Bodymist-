@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ขอบคุณสำหรับคำสั่งซื้อ | Body Scent</title>
+  <meta name="robots" content="noindex">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* ให้เนื้อหาอยู่กลางหน้าจอ และดัน footer ลงล่างสุด */
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      min-height: 100svh;
+    }
+
+    main {
+      display: flex;
+      flex: 1;
+      align-items: center;
+      padding-block: var(--space-5);
+      background: linear-gradient(180deg, var(--ivory) 0%, var(--cream) 100%);
+    }
+
+    .thanks__title {
+      font-size: clamp(2rem, 5vw, 3.25rem);
+    }
+
+    .thanks p {
+      margin-bottom: var(--space-4);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">Body Scent</a>
+      <nav aria-label="เมนูหลัก">
+        <ul class="nav">
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="product.html">สินค้า</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container thanks">
+      <h1 class="thanks__title heading-mark">ขอบคุณสำหรับคำสั่งซื้อ</h1>
+      <p>เราได้รับข้อมูลของคุณเรียบร้อยแล้ว</p>
+      <a class="btn btn--outline" href="index.html">กลับหน้าแรก</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Body Scent</p>
+    </div>
+  </footer>
+
+</body>
+</html>

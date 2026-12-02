@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สินค้าทั้งหมด | Body Scent</title>
+  <meta name="description" content="น้ำหอมฉีดตัวและโรลออน Body Scent เลือกกลิ่นตามอารมณ์ได้ทั้ง Fresh, Sweet, Confident และ Romance">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* ส่วนเสริมเฉพาะหน้าสินค้า (ใช้ตัวแปรจาก style.css) */
+
+    .nav a[aria-current="page"] {
+      color: var(--ink);
+      text-decoration: underline;
+      text-decoration-color: var(--gold);
+      text-underline-offset: 0.5em;
+    }
+
+    .section--page {
+      padding-block: var(--space-5) var(--space-6);
+    }
+
+    .section--page .section-head {
+      margin-bottom: var(--space-4);
+    }
+
+    .page-title {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">Body Scent</a>
+      <nav aria-label="เมนูหลัก">
+        <ul class="nav">
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="product.html" aria-current="page">สินค้า</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--page">
+      <div class="container">
+
+        <div class="section-head">
+          <h1 class="page-title heading-mark">สินค้าทั้งหมด</h1>
+          <p>น้ำหอมฉีดตัวและโรลออน เลือกกลิ่นที่เข้ากับอารมณ์ของคุณ</p>
+        </div>
+
+        <!-- script.js สร้างปุ่มกรองและการ์ดสินค้าใส่สอง element นี้เอง -->
+        <div id="filter-bar" class="filter" role="group" aria-label="กรองสินค้าตามกลิ่น"></div>
+
+        <div id="product-list" class="product-grid" aria-live="polite">
+          <p>กำลังโหลดสินค้า...</p>
+        </div>
+
+        <noscript>
+          <p>กรุณาเปิดใช้งาน JavaScript เพื่อดูรายการสินค้า</p>
+        </noscript>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Body Scent</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
